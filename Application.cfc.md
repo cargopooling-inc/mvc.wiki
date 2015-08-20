@@ -6,7 +6,7 @@ component extends="mvc.DJango"{
 }
 ```
 
-2 customize the frameworks parameters 
+2 customize the [frameworks parameters](https://github.com/cargopooling-inc/mvc/wiki/frameworks-parameters)
 
 ```
 this.mvc_configurations = {
