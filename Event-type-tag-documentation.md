@@ -21,3 +21,10 @@ name="event.type.name"
 <after/>
 ```
 [After tag documentation](https://github.com/cargopooling-inc/mvc/wiki/After-tag-documentation)
+
+
+***
+
+
+**Parents** :
+[event-types](https://github.com/cargopooling-inc/mvc/wiki/Event-types-tag-documentation)
