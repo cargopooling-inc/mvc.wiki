@@ -25,3 +25,8 @@
 * [beanFactoryAdapter](https://github.com/cargopooling-inc/mvc/wiki/)
 * [beanFactoryAdapterScope](https://github.com/cargopooling-inc/mvc/wiki/)
 * [beanFactoryAdapterVar](https://github.com/cargopooling-inc/mvc/wiki/)
+
+
+***
+
+**Parents**: [Application.cfc](https://github.com/cargopooling-inc/mvc/wiki/Application.cfc) 
