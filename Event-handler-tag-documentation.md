@@ -1,0 +1,36 @@
+# Event-handler tag documentation
+
+```
+<event-handler>
+
+<!-- Child tags -->
+
+</event-handler>
+```
+
+**Attributes**
+
+None
+
+**Child Tags**
+
+```
+<broadcasts/>
+```
+Broadcasts tag documentation
+
+
+```
+<views/>
+```
+Views tag documentation
+
+
+```
+<results/>
+```
+Results tag documentation
+
+
+**Parents** :
+[event-handlers](https://github.com/cargopooling-inc/mvc/wiki/event-handlers)
