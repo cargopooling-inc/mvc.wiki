@@ -13,6 +13,7 @@
 ```
 <value />
 ```
+Value tag documentation
 
 **Attributes**
 
