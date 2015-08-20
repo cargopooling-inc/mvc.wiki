@@ -1,6 +1,6 @@
 # Frameworks parameters
 
-* [urlManager](https://github.com/cargopooling-inc/mvc/wiki/)
+* [urlManager](https://github.com/cargopooling-inc/mvc/wiki/URL-Manager)
 * [viewLocation](https://github.com/cargopooling-inc/mvc/wiki/)
 * [eventName](https://github.com/cargopooling-inc/mvc/wiki/)
 * [errorEvent](https://github.com/cargopooling-inc/mvc/wiki/)
