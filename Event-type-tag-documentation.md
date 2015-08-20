@@ -1,0 +1,23 @@
+# Event-type tag documentation
+
+```
+<event-type/>
+```
+
+**Attributes**
+
+```
+name="event.type.name"
+```
+
+**Child tags**
+
+```
+<before/>
+```
+Before tag documentation
+
+```
+<after/>
+```
+After tag documentation
