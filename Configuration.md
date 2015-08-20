@@ -1,3 +1,3 @@
 # How to configure
 
-* Application.cfc
+* [Application.cfc](https://github.com/cargopooling-inc/mvc/wiki/Application.cfc)
