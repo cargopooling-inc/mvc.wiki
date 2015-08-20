@@ -10,7 +10,15 @@
 
 **Attributes**
 
-None
+```
+name="event.name" 
+access="public|private" 
+contentType="text/html;charset=utf-8" 
+cache="true|false" 
+cacheKey="url or form variable name" 
+cachetimeout="Integer timeout value in seconds" 
+type="event.type.name comma separated"
+```
 
 **Child Tags**
 
