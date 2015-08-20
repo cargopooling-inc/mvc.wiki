@@ -1,6 +1,10 @@
 # Event-types tag documentation
 
 ```
+<event-types>
+
+<!-- Child Tags -->
+
 <event-types />
 ```
 
