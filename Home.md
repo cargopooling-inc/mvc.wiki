@@ -31,3 +31,4 @@ Compatible with the ModelGlue XML configuration, Controllers and Views with very
 
 * [How to install](https://github.com/cargopooling-inc/mvc/wiki/Install)
 * [Configuration](https://github.com/cargopooling-inc/mvc/wiki/Configuration)
+* [Examples](https://github.com/cargopooling-inc/mvc/wiki/Examples)
