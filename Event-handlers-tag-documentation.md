@@ -1,7 +1,11 @@
 # Event-handlers tag documentation
 
 ```
-<event-handlers />
+<event-handlers>
+
+<!-- Child tags -->
+
+</event-handlers>
 ```
 
 **Attributes**
@@ -14,3 +18,6 @@ None
 <event-handler/>
 ```
 Event-handler tag documentation
+
+**Parents** :
+[modelglue](https://github.com/cargopooling-inc/mvc/wiki/ModelGlue-XML)
