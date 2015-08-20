@@ -19,7 +19,7 @@ Compatible with the ModelGlue XML configuration, Controllers and Views with very
 * Advanced URL manager for manage Apache URL Rewrite.
 * Custom HTTP Status for manage missing event (404) or an exception (500)
 * Connect to ColdSpring or others IOC frameworks directly in Application.cfc
-* Manage onApplicationStart, onSessionStart, onSessionEnd Application.cfc.
+* Manage onApplicationStart, onSessionStart, onSessionEnd in Application.cfc
 
 ## Requirements
 
