@@ -28,5 +28,5 @@ Compatible with the ModelGlue XML configuration, Controllers and Views with very
 
 ## Documentation
 
-* Install
+* [How to install](https://github.com/cargopooling-inc/mvc/wiki/Install)
 * Configuration
