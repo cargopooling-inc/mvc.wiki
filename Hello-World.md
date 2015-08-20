@@ -1,4 +1,4 @@
-# Hello world
+# Hello World
 
 1. [Install Framework](https://github.com/cargopooling-inc/mvc/wiki/Install)
 2. [Configure Application.cfc](https://github.com/cargopooling-inc/mvc/wiki/Application.cfc)
