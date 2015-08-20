@@ -143,7 +143,7 @@ component extends="mvc.core.Controller" {
 
     <body>
 
-        <cfif event.exists('model')>
+        <cfif event.exists('hello.message')>
 
         <h1>Hello #event.getValue('hello.message').getName()# !</h1>
 
