@@ -2,7 +2,7 @@
 
 * [urlManager](https://github.com/cargopooling-inc/mvc/wiki/URL-Manager)
 * [viewLocation](https://github.com/cargopooling-inc/mvc/wiki/View-Location)
-* [eventName](https://github.com/cargopooling-inc/mvc/wiki/)
+* [eventName](https://github.com/cargopooling-inc/mvc/wiki/Event-Name)
 * [errorEvent](https://github.com/cargopooling-inc/mvc/wiki/)
 * [errorEventStatus](https://github.com/cargopooling-inc/mvc/wiki/)
 * [missingEvent](https://github.com/cargopooling-inc/mvc/wiki/)
