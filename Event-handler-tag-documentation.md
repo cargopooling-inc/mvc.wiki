@@ -15,7 +15,7 @@ name="event.name"
 access="public|private" 
 contentType="text/html;charset=utf-8" 
 cache="true|false" 
-cacheKey="url or form variable name" 
+cacheKey="url or form variable name comma separated" 
 cachetimeout="Integer timeout value in seconds" 
 type="event.type.name comma separated"
 ```
