@@ -25,7 +25,7 @@ conflict="append|prepend|overwrite"
 ```
 <value />
 ```
-Value tag documentation
+[Value tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Value-tag-documentation)
 
 ***
 
