@@ -9,6 +9,7 @@ Compatible with the ModelGlue XML configuration, Controllers and Views with very
 ## Features
 
 * Programmatically configuration or create a custom configuration file with a custom parser.
+* Dynamic XML configuration with expression ${variable}
 * Framework parameters configuration into Application.cfc this variables.
 * Caching single event or single view with a different configuration.
 * Cache storage Stored in Application Scope and EhCache.
