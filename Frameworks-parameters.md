@@ -4,7 +4,7 @@
 * [viewLocation](https://github.com/cargopooling-inc/mvc/wiki/View-Location)
 * [eventName](https://github.com/cargopooling-inc/mvc/wiki/Event-Name)
 * [errorEvent](https://github.com/cargopooling-inc/mvc/wiki/Error-Event)
-* [errorEventStatus](https://github.com/cargopooling-inc/mvc/wiki/)
+* [errorEventStatus](https://github.com/cargopooling-inc/mvc/wiki/Error-Event-Status)
 * [missingEvent](https://github.com/cargopooling-inc/mvc/wiki/)
 * [missingEventStatus](https://github.com/cargopooling-inc/mvc/wiki/)
 * [defaultEventStatus](https://github.com/cargopooling-inc/mvc/wiki/)
