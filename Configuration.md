@@ -2,13 +2,13 @@
 
 **Application.cfc**
 
-1. Open the Application.cfc and extends mvc.DJango
+1 Open the Application.cfc and extends mvc.DJango
 
 `component extends="mvc.DJango"{
  }
 `
 
-2. customize the frameworks parameters 
+2 customize the frameworks parameters 
 
 ` this.mvc_configurations = {`
 
@@ -39,3 +39,28 @@
         `beanFactoryAdapterVar="mvc_beanFactory"`
 
     `};`
+
+3 configure Application.cfc events
+
+
+`component extends="mvc.DJango"{`
+
+    
+
+    `function onRequestStart(){`
+        `super.onRequestStart();`
+    `}`
+
+    `function onSessionStart(){`
+        `super.onSessionstart();`
+    `}`
+
+    `function onSessionEnd(){`
+        `super.onSessionEnd();`
+    `}`
+
+    `function onApplicationStart(){`
+        `super.onApplicationStart();`
+    `}`
+
+`}`
