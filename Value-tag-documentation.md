@@ -1,11 +1,7 @@
 # Value tag documentation
 
 ```
-<value>
-
-<!-- Child Tags -->
-
-</value>
+<value />
 ```
 
 **Attributes**
