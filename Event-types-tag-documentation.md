@@ -17,4 +17,4 @@ None
 ```
 <event-type/>
 ```
-Event-type tag documentation
+[Event-type tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Event-type-tag-documentation)
