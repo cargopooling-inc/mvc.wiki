@@ -17,19 +17,19 @@ None
 ```
 <broadcasts/>
 ```
-Broadcasts tag documentation
+[Broadcasts tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Broadcasts-tag-documentation)
 
 
 ```
 <views/>
 ```
-Views tag documentation
+[Views tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Views-tag-documentation)
 
 
 ```
 <results/>
 ```
-Results tag documentation
+[Results tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Results-tag-documentation)
 
 
 ***
