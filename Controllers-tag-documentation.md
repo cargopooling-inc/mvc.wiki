@@ -14,3 +14,10 @@ None
 <controller/>
 ```
 Controller tag documentation
+
+
+***
+
+
+**Parents** :
+[modelglue](https://github.com/cargopooling-inc/mvc/wiki/ModelGlue-XML)
