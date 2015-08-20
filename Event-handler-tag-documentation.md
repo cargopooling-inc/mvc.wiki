@@ -32,5 +32,8 @@ Views tag documentation
 Results tag documentation
 
 
+***
+
+
 **Parents** :
 [event-handlers](https://github.com/cargopooling-inc/mvc/wiki/event-handlers)
