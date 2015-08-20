@@ -14,7 +14,7 @@
 name="view.name" 
 template="file.cfm" 
 cache="true|false" 
-cacheKey="url or form variable name comma separated" 
+cacheKey="event variables name comma separated" 
 cachetimeout="Integer timeout value in seconds" 
 conflict="append|prepend|overwrite"
 ```
