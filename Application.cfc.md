@@ -63,3 +63,8 @@ component extends="mvc.DJango"{
 
 }
 ```
+
+
+***
+
+**Parents**:[Configuration](https://github.com/cargopooling-inc/mvc/wiki/Configuration)
