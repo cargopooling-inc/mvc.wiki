@@ -17,7 +17,7 @@ None
 ```
 <include/>
 ```
-Include tag documentation
+[Include tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Include-tag-documentation)
 
 ***
 
