@@ -8,13 +8,6 @@
 </include>
 ```
 
-**Child Tags**
-
-```
-<value />
-```
-Value tag documentation
-
 **Attributes**
 
 ```
@@ -26,6 +19,13 @@ cachetimeout="Integer timeout value in seconds"
 conflict="append|prepend|overwrite"
 ```
 
+
+**Child Tags**
+
+```
+<value />
+```
+Value tag documentation
 
 ***
 
