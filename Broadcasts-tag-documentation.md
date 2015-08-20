@@ -17,7 +17,7 @@ None
 ```
 <message/>
 ```
-Message tag documentation
+[Message tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Message-tag-documentation)
 
 ***
 
