@@ -12,11 +12,11 @@
 ```
 <include/>
 ```
-Include tag documentation
+[Include tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Include-config-tag-documentation)
 ```
 <event-types/>
 ```
-Event-types tag documentation
+[Event-types tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Event-types-tag-documentation)
 ```
 <controllers/>
 ```
