@@ -15,9 +15,9 @@ name="event.type.name"
 ```
 <before/>
 ```
-Before tag documentation
+[Before tag documentation](https://github.com/cargopooling-inc/mvc/wiki/Before-tag-documentation)
 
 ```
 <after/>
 ```
-After tag documentation
+[After tag documentation](https://github.com/cargopooling-inc/mvc/wiki/After-tag-documentation)
